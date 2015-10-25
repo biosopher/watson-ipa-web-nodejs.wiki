@@ -3,7 +3,7 @@
 
 2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli) if you haven't already.
 
-3. Edit the `manifest.yml` file and change `<application-name>` to something unique. The name you use determines the URL of your application. For example, `<application-name>.mybluemix.net`.
+3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application-name>` to something unique. The name you use determines the URL of your application. For example, `<application-name>.mybluemix.net`.
 ```
 applications:
 - services:
@@ -24,9 +24,9 @@ $ cf login -u <your user ID>
 $ cf create-service natural_language_classifier free natural-language-classifier-service
 ```
 
-6. Update the app.js file with the classifier id in the response from the API when you create the classifier.
+6. Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier.
 
-7. Update the app.js file with the classifier id in the response from the API when you create the classifier. 
+7. Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
 ```
 $ cf push
 ```
