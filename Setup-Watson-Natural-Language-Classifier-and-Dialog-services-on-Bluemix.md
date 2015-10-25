@@ -4,14 +4,20 @@
 2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli) if you haven't already.
 
 3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application-name>` to something unique. The name you use determines the URL of your application. For example, `<application-name>.mybluemix.net`.
+
 ```
 applications:
 - services:
   - natural-language-classifier-service
-  name: <application-name>
-  command: node app.js
-  path: .
-  memory: 128M
+    name: <application-name>
+    command: node app.js
+    path: .
+    memory: 128M
+  - dialog-service
+    name: <application-name>
+    command: node app.js
+    path: .
+    memory: 128M
 ```
 4. Connect to Bluemix with the command line tool.  
 ```
