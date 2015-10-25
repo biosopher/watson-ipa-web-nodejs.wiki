@@ -8,8 +8,12 @@ Setup your Bluemix account and login from the command line using Cloud Foundry i
 Train an NLC service using a long list of training pairs consisting of user test queries matched to our pre-defined classes     your Bluemix account and login from the command line using Cloud Foundry in order to launch your Watson services.
 
 
-* [Configure your Dialog service with IBM's Dialog XML](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML)
-* Connect the NodeJS app to your Natural Language Classifier service
-* Connect the NodeJS app to your Dialog service
-* [Running the app at http://localhost:300](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Running-Locally)
+3) [Configure your Dialog service with IBM's Dialog XML](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML)
+
+4) Connect the NodeJS app to your Natural Language Classifier service
+
+5) Connect the NodeJS app to your Dialog service
+
+6) [Running the app at http://localhost:300](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Running-Locally)
+
 * [Troubleshooting](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Troubleshooting)
