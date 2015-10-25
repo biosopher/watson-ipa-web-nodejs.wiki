@@ -1,1 +1,14 @@
 ###Configure your Dialog service with IBM's Dialog XML
+
+### Upload a Dialog File
+Now that we have a WDS instance bound to the app, we can use the credentials we received in the previous step to author a dialog file which contains chat flows. The dialog file for this application is packaged with the project at /movieapp-dialog/src/main/resources/dialog_files/movieapp-dialog-file.xml. Use the following command to upload this file to Bluemix:
+```
+curl -X POST -F "file=@{dialogFile}" -F "name={dialogName}" https://gateway.watsonplatform.net/dialog-beta/api/v1/dialogs -u "{username}:{password}"
+```
+where, `dialogFile` is the name of the xml dialog file you wish to upload, `dialogName` is a unique name you give to the dialog you are uploading and, the `username` and `password` are the credentials you obtained in the previous step.
+_**Note:** Do not forget the @ symbol before the dialogFile._
+
+If the upload is successful, you will get a response which looks like the following:
+```
+{"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
+```
