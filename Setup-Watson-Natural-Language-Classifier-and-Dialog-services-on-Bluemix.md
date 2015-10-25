@@ -24,7 +24,6 @@ $ cf login -u <your user ID>
 ```
 $ cf create-service natural_language_classifier free natural-language-classifier-service
 ```
-
 2. Create the Dialog service
 ```
 $ cf create-service natural_language_classifier free natural-language-classifier-service
