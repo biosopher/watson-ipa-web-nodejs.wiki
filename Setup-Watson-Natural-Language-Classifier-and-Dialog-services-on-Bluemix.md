@@ -28,11 +28,11 @@ $ cf login -u <your user ID>
 ### Create the Services on Bluemix
 1. Create the Natural Language Classifier service
 ```
-$ cf create-service natural_language_classifier free natural-language-classifier-service
+$ cf create-service natural_language_classifier standard natural-language-classifier-service
 ```
 2. Create the Dialog service
 ```
-$ cf create-service natural_language_classifier free natural-language-classifier-service
+$ cf create-service dialog standard dialog-service
 ```
 
 
