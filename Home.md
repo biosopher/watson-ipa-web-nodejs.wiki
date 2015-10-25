@@ -1,7 +1,12 @@
 The following sections will guide you through these tasks:
 
-* [Setup Watson Natural Language Classifier and Dialog services on Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Setup-Watson-Natural-Language-Classifier-and-Dialog-services-on-Bluemix)
-* [Train the Natural Language Classifier service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service)
+1. [Setup Watson Natural Language Classifier and Dialog services on Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Setup-Watson-Natural-Language-Classifier-and-Dialog-services-on-Bluemix)
+Setup your Bluemix account and login from the command line using Cloud Foundry in order to launch your Watson services.
+
+2. [Train the Natural Language Classifier service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service)
+Train an NLC service using a long list of training pairs consisting of user test queries matched to our pre-defined classes     your Bluemix account and login from the command line using Cloud Foundry in order to launch your Watson services.
+
+
 * [Configure your Dialog service with IBM's Dialog XML](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML)
 * Connect the NodeJS app to your Natural Language Classifier service
 * Connect the NodeJS app to your Dialog service
