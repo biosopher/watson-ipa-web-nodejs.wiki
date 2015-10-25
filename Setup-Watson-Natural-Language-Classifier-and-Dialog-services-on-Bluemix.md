@@ -1,4 +1,4 @@
-### Getting Started
+### Setup Bluemix and Cloud Foundry
 1. You need a Bluemix account. If you don't have one, [sign up](https://apps.admin.ibmcloud.com/manage/trial/bluemix.html).
 
 2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli) if you haven't already.
@@ -19,7 +19,7 @@ $ cf api https://api.ng.bluemix.net
 $ cf login -u <your user ID>
 ```
 
-5. Create the Natural Language Classifier service in Bluemix.
+### Create the Natural Language Classifier service in Bluemix.
 ```
 $ cf create-service natural_language_classifier free natural-language-classifier-service
 ```
@@ -34,49 +34,6 @@ For more details about developing applications that use Watson Developer Cloud s
 
 8. To get the app to respond to input, you need to train the classifier. For information about how to train with the sample data, see the tutorial.
 
-### Running locally
-1. Download and install Node.js and npm.
+### Create the Dialog service in Bluemix.
 
-2. Configure the code to connect to your service:
-  i. Copy the credentials from your natural-language-classifier-service service in Bluemix. Run the following command:
-  ```
-  $ cf env <application-name>
-  ```
-  Example output:
-  ```
-  System-Provided:
-  {
-    "VCAP_SERVICES": {
-      "natural_language_classifier": [
-        {
-          "credentials": {
-            "password": "<password>",
-            "url": "<url>",
-            "username": "<username>"
-          }
-          "label": "natural-language-classifier",
-          "name": "natural-language-classifier-service",
-          "plan": "free",
-          "tags": [
-            ... 
-          ]
-        }
-      ]
-    }
-  }
-  ```
-  ii. Copy `username`, `password`, and `url` from the credentials.
-  iii. Open the app.js file and paste the username, password, and url credentials for the service.
-  iv. In the app.js file paste the "Classifier ID". Save the app.js file.
-  
-5. Install all packages required by Node.JS
-  i. Change to the new directory that contains the project.
-  ii. Run the following command:node
-  ```
-  $ npm install
-  ```
-6. Run the following command to start the application:
-```
-node app.js
-```
-7. Point your browser to [http://localhost:3000](http://localhost:3000).
+
