@@ -30,7 +30,7 @@ $ cf create-service natural_language_classifier free natural-language-classifier
 ```
 $ cf push
 ```
-For more details about developing applications that use Watson Developer Cloud services in Bluemix, see Getting started with Watson Developer Cloud and Bluemix.
+For more details about developing applications that use Watson Developer Cloud services in Bluemix, see [Getting started with Watson Developer Cloud and Bluemix](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/getting_started/).
 
 8. To get the app to respond to input, you need to train the classifier. For information about how to train with the sample data, see the tutorial.
 
