@@ -33,7 +33,15 @@ $ curl -u "{username}":"{password}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}"
 ```
 
-### Testing Your Classifier
+### Update Project with the Classifer
+Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
+
+Push the updated files to Bluemix.
+```
+$ cf push
+```
+
+### Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
 
 Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `{username}`, `{password}`, and `{classifier_id}` with your information: 
@@ -70,9 +78,3 @@ Here are some other sample questions to classify:
 * I want to meet at 5pm with John
 
 For information on training, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
-3. Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
-```
-$ cf push
-```
-For more details about developing applications that use Watson Developer Cloud services in Bluemix, see [Getting started with Watson Developer Cloud and Bluemix](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/getting_started/).
-
