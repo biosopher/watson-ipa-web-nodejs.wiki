@@ -1,8 +1,78 @@
 ###How to Train the Natural Language Classifier service
-To get the app to respond to input, you need to train the classifier. For information about how to train with the sample data, see the [tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
+To get the app to classify the user's text input, we first need to train an NLC classifier. Issue the following cURL command to call the POST /classifiers/ method, which uploads the training data and creates the classifier:
 
+* Replace `{username}` and `{password}` with the service credentials you from the previous section when you created your NLC service instance.
+* Replace `{path_to_project}` with the path to [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) located in [{project root}/nlc](https://github.com/biosopher/watson-ipa-web-nodejs/tree/master/nlc).
+```
+$ curl -i -u "{username}":"{password}" \
+-F training_data=@{path_to_project}/nlc/ipa-web-nlc_training.csv \
+-F training_metadata="{\"language\":\"en\",\"name\":\"IPAClassifier\"}" \
+"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers"
+```
+
+The response includes a new classifier ID and status. For example:
+```
+{
+"name": "IPAClassifier",
+"language": "en",
+"status": "Training",
+"url": "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/10D41B-nlc-1",
+"classifier_id": "10D41B-nlc-1",
+"created": "2015-05-28T18:01:57.393Z",
+"status_description": "The classifier instance is in its training phase, not yet ready to accept classify requests"
+}
+```
+
+Training begins immediately and must finish before you can query the classifier. 
+
+Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
+
+Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `{username}`, `{password}`, and `{classifier_id}' with your information:
+```
+$ curl -u "{username}":"{password}" \
+"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}"
+```
+
+### Testing Your Classifier
+Now that the classifier is trained, you can query it.
+
+Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `{username}`, `{password}`, and `{classifier_id}` with your information: 
+```
+$ curl -G -u "{username}":"{password}" \
+"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}/classify" \
+--data-urlencode "text=Please schedule a meeting with Sue at 5pm tomorrow"
+```
+The API returns a response that includes the name of class for which the classifier has the highest confidence. Other class-confidence pairs are listed in descending order of confidence:
+```
+{
+      "classifier_id": "10D41B-nlc-1",
+      "url": "https://gateway.watsonplatform.net/natural-language-classifier/api/v1",
+      "text": "Please schedule a meeting with Sue at 5pm tomorrow",
+      "top_class": "action-meeting-create",
+      "classes": [
+          {
+              "class_name": "action-meeting-create",
+              "confidence": 0.9998201258549781
+          },
+          {
+              "class_name": "action-email-create",
+              "confidence": 0.00017987414502176904
+          }
+      ]
+}
+```
+The confidence value represents a percentage, and higher values represent higher confidences. The response includes up to 10 classes.  So for example, if you have 10 or fewer classes in your training data, the sum of all confidence values is 100%.  Review the top class for the questions to see how the classifier is predicting them.
+
+Here are some other sample questions to classify:
+* Schedule a meeting
+* Arrange a meeting at 5p
+* Make a meeting with Sue
+* I want to meet at 5pm with John
+
+For information on training, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
 3. Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
 ```
 $ cf push
 ```
 For more details about developing applications that use Watson Developer Cloud services in Bluemix, see [Getting started with Watson Developer Cloud and Bluemix](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/getting_started/).
+
