@@ -8,10 +8,10 @@
 declared-services:
   ipa-dialog_service:
     label: dialog
-    plan: ecosystem
+    plan: standard
   ipa-natural_language_classifier_service:
     label: natural_language_classifier
-    plan: ecosystem
+    plan: standard
 applications:
 - services:
   - ipa-natural_language_classifier_service
