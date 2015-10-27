@@ -1,4 +1,4 @@
-###How to Train the Natural Language Classifier service
+###Train Your Natural Language Classifier service
 To get the app to classify the user's text input, we first need to train an NLC classifier. We'll do this using [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) which contains the user text examples mapped to predefined classes.
 
 1. `cd` to the root directory of your project where we'll issue the following cURL command to call the POST /classifiers/ method which uploads the training data and creates the classifier.
