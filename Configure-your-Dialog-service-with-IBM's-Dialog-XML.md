@@ -76,7 +76,7 @@ Adjust the path to your dialog file as necessary.  Replace `<username>` and `<pa
 
 _**Note:** Do not forget the @ symbol after the equals sign in the `file=@dialogs/ipa-v1.xml` parameter._
 
-If the upload is successful, you will get a response which looks like the following:
+If the upload is successful, you will get a response which looks like the following.
 ```
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
 ```
