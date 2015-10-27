@@ -80,6 +80,7 @@ If the upload is successful, you will get a response which looks like the follow
 ```
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
 ```
+### How to View all Dialog Files on Your Dialog Service
 To view all the dialog files uploaded to your service, use this command:
 ```
 curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
