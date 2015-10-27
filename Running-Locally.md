@@ -44,6 +44,7 @@
   $ npm install
   ```
 4. Run the following command to start the application:
+
   ```
   node app.js
   ```
