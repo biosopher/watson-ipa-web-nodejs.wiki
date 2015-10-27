@@ -70,7 +70,7 @@ The output will look similar to this:
 ### Upload the Watson Dialog File
 Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
 ```
-curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=ipa_demo" https://gateway.watsonplatform.net/dialog-beta/api/v1/dialogs -u "<username>:<password>"
+curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=ipa_demo" https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
 ```
 Adjust the path to your dialog file as necessary.  Replace `<username>` and `<password>` with the `username` and `password` credentials for the Dialog service from the prior step..
 
@@ -79,6 +79,14 @@ _**Note:** Do not forget the @ symbol before the dialogFile._
 If the upload is successful, you will get a response which looks like the following:
 ```
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
+```
+To view all the dialog files uploaded to your service, use this command:
+```
+curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
+```
+The response with available dialogs looks like the following:
+```
+{"dialogs":[{"name":"ipa_demo", "dialog_id":"3d19efa8-4ba6-4ab4-a9a7-9e531c283935"}]}
 ```
 
 ### How does IBM's Watson Dialog XML Work
