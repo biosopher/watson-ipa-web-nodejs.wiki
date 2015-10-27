@@ -1,3 +1,8 @@
+### Push to Bluemix
+Run the following command to push the application:
+```
+cf push
+```
 
 ### Application Push Errors
 If you didn't create your services properly, then you'll see an error like this error
