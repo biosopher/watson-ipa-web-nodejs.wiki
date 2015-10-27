@@ -1,4 +1,4 @@
-### Get Access Credentials for Your Dialog Service Instance
+### Get Access Credentials for Your Dialog Service
 
 #### Upload the Watson Dialog File
 Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
