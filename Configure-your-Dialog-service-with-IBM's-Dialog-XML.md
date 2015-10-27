@@ -27,7 +27,7 @@ Use this command after replacing the `<dialog_id>`:
 ```
 curl -X DELETE https://gateway.watsonplatform.net/dialog/api/v1/dialogs/<dialog_id> -u "<username>:<password>"
 ```
-#### How does IBM's Watson Dialog XML Work
+#### How does IBM's Watson Dialog XML Work?
 I hope to come back and write a detailed explanation of the dialog.xml file.  To get started though, walk through  the [Watson Dialog tutorial](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/tutorial_advanced.shtml) and also review the [various XML elements in the dialog XML schema](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/layout_layout.shtml). 
 
 ### And Now the Final Step
