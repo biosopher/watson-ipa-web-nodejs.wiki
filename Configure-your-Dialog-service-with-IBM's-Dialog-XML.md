@@ -1,9 +1,78 @@
-### Configure your Dialog service with IBM's Dialog XML
-We will now push our dialog schema to our the Dialog service bound to the app. We can use the credentials we received in the previous step to author a dialog file which contains chat flows. The dialog file for this application is packaged with the project at /movieapp-dialog/src/main/resources/dialog_files/movieapp-dialog-file.xml. Use the following command to upload this file to Bluemix:
+### Get Access Credentials for Your Dialog Service Instance
+1. The following command will display access credentials for the Dialog service.  Replace `<application_name>` with your application's name.
 ```
-curl -X POST -F "file=@{dialogFile}" -F "name={dialogName}" https://gateway.watsonplatform.net/dialog-beta/api/v1/dialogs -u "{username}:{password}"
+cf env <application_name>
 ```
-where, `dialogFile` is the name of the xml dialog file you wish to upload, `dialogName` is a unique name you give to the dialog you are uploading and, the `username` and `password` are the credentials you obtained in the previous step.
+The output will look similar to this:
+```
+{
+ "VCAP_SERVICES": {
+  "dialog": [
+   {
+    "credentials": {
+     "password": "HGHglThMFjUH",
+     "url": "https://gateway.watsonplatform.net/dialog/api",
+     "username": "eb78e217-69c2-461c-b722-fae7f65efb04"
+    },
+    "label": "dialog",
+    "name": "ipa-dialog_service",
+    "plan": "standard",
+    "tags": [
+     "watson",
+     "ibm_created",
+     "ibm_dedicated_public"
+    ]
+   }
+  ],
+  "natural_language_classifier": [
+   {
+    "credentials": {
+     "password": "cAUVlR5e2O3J",
+     "url": "https://gateway.watsonplatform.net/natural-language-classifier/api",
+     "username": "0e7bc536-f63c-4174-b44d-27a5dbb28d20"
+    },
+    "label": "natural_language_classifier",
+    "name": "ipa-natural_language_classifier_service",
+    "plan": "standard",
+    "tags": [
+     "watson",
+     "ibm_created",
+     "ibm_dedicated_public"
+    ]
+   }
+  ]
+ }
+}
+
+{
+ "VCAP_APPLICATION": {
+  "application_name": "<application_name>",
+  "application_uris": [
+   "<application_name>.mybluemix.net"
+  ],
+  "application_version": "0ab29130-3118-40aa-96f1-fa69da69e316",
+  "limits": {
+   "disk": 1024,
+   "fds": 16384,
+   "mem": 128
+  },
+  "name": "<application_name>",
+  "space_id": "433a3902-f6fb-4c34-9819-1ff92f58579a",
+  "space_name": "dev",
+  "uris": [
+   "<application_name>.mybluemix.net"
+  ],
+  "users": null,
+  "version": "0ab29130-3118-40aa-96f1-fa69da69e316"
+ }
+}
+```
+2. We'll now push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
+```
+curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=ipa_demo" https://gateway.watsonplatform.net/dialog-beta/api/v1/dialogs -u "<username>:<password>"
+```
+Adjust the path to your dialog file as necessary.  Replace `<username>` and `<password>` with the `username` and `password` credentials for the Dialog service from the prior step..
+
 _**Note:** Do not forget the @ symbol before the dialogFile._
 
 If the upload is successful, you will get a response which looks like the following:
