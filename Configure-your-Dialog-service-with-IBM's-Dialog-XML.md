@@ -1,5 +1,5 @@
 ### Get Access Credentials for Your Dialog Service Instance
-1. The following command will display access credentials for the Dialog service.  Replace `<application_name>` with your application's name.
+The following command will display access credentials for the Dialog service.  Replace `<application_name>` with your application's name.
 ```
 cf env <application_name>
 ```
@@ -67,7 +67,7 @@ The output will look similar to this:
  }
 }
 ```
-2. We'll now push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
+Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
 ```
 curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=ipa_demo" https://gateway.watsonplatform.net/dialog-beta/api/v1/dialogs -u "<username>:<password>"
 ```
