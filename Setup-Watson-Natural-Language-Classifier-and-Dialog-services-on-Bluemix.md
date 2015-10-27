@@ -50,3 +50,5 @@ Or if you didn't create your Dialog service properly, you'll get this.
 ```
 Could not find service ipa-dialog_service to bind to <application_name>
 ```
+### Not there yet...!
+If you tried connect to the app now, you would get error as we haven't trained an NLC classifier or uploaded a Watson Dialog file to the Dialog service.  Let's do that next
