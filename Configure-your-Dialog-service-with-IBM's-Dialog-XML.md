@@ -74,7 +74,7 @@ curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=ipa_demo" https://gateway.wa
 ```
 Adjust the path to your dialog file as necessary.  Replace `<username>` and `<password>` with the `username` and `password` credentials for the Dialog service from the prior step..
 
-_**Note:** Do not forget the @ symbol before after in the `file=@dialogs/ipa-v1.xml` parameter._
+_**Note:** Do not forget the @ symbol after the equals sign in the `file=@dialogs/ipa-v1.xml` parameter._
 
 If the upload is successful, you will get a response which looks like the following:
 ```
