@@ -30,7 +30,9 @@
   }
   ```
   ii. Copy `username`, `password`, and `url` from the credentials.
+
   iii. Open the app.js file and paste the username, password, and url credentials for the service.
+
   iv. In the app.js file paste the "Classifier ID". Save the app.js file.
   
 5. Install all packages required by Node.JS
