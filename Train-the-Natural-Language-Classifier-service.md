@@ -26,12 +26,22 @@ The response includes a new classifier ID and status. For example:
 ### Wait for Training to Complete
 Training begins immediately but must finish before you can query the classifier. Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
 
-Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>' with your information:
+Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>` with your information:
 ```
 $ curl -u "<username>":"<password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>"
 ```
-
+Once the classifier is trained, you will see something like this:
+```
+{
+  "classifiers" : [ {
+    "classifier_id" : "10D41B-nlc-1",
+    "url" : "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/10D41B-nlc-1",
+    "name" : "IPAClassifier",
+    "language" : "en",
+    "created" : "2015-05-28T18:08:57.393Z"
+  } ]
+```
 ### Update Project with the Classifer
 Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
 
