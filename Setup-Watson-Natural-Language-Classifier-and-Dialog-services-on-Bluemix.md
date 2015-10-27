@@ -3,20 +3,23 @@
 
 2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli) if you haven't already.
 
-3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application-name>` to something unique. The name you use determines the URL of your application. For example, `<application-name>.mybluemix.net`.
+3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `{application_name}` to something unique. The name you use determines the URL of your application. For example, `{application_name}.mybluemix.net`.
 ```
+declared-services:
+  ipa-dialog_service:
+    label: dialog
+    plan: ecosystem
+  ipa-natural_language_classifier_service:
+    label: natural_language_classifier
+    plan: ecosystem
 applications:
 - services:
-  - natural-language-classifier-service
-    name: <application-name>
-    command: node app.js
-    path: .
-    memory: 128M
-  - dialog-service
-    name: <application-name>
-    command: node app.js
-    path: .
-    memory: 128M
+  - ipa-natural_language_classifier_service
+  - ipa-dialog_service
+  name: {application_name}
+  command: node app.js
+  path: .
+  memory: 128M
 ```
 4. Connect to Bluemix with the command line tool.  
 ```
@@ -27,12 +30,18 @@ $ cf login -u <your user ID>
 ### Create the Services on Bluemix
 1. Create the Natural Language Classifier service
 ```
-$ cf create-service natural_language_classifier standard natural-language-classifier-service
+$ cf create-service natural_language_classifier standard ipa-natural_language_classifier_service
 ```
 2. Create the Dialog service
 ```
-$ cf create-service dialog standard dialog-service
+$ cf create-service dialog standard ipa-dialog_service
 ```
 
-
-
+### Application Push Errors
+If you didn't create your services properly, then you'll see an error like this error
+```
+Could not find service ipa-natural_language_classifier_service to bind to {application_name}
+```
+```
+Could not find service ipa-dialog_service to bind to {application_name}
+```
