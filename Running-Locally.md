@@ -36,6 +36,7 @@
 5. Install all packages required by Node.JS
 
   i. Change to the new directory that contains the project.
+  
   ii. Run the following command:node
   ```
   $ npm install
