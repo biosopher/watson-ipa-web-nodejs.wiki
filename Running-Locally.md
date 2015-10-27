@@ -35,7 +35,7 @@
 
   iv. In the app.js file paste the "Classifier ID". Save the app.js file.
   
-5. Install all packages required by Node.JS
+3. Install all packages required by Node.JS
 
   i. Change to the new directory that contains the project.
   
@@ -43,11 +43,11 @@
   ```
   $ npm install
   ```
-6. Run the following command to start the application:
+4. Run the following command to start the application:
 ```
 node app.js
 ```
-7. Point your browser to [http://localhost:3000](http://localhost:3000).
+5. Point your browser to [http://localhost:3000](http://localhost:3000).
 
 **Invalid Credentials?**
 If you see this error, you likely did not enter your service credentials properly.
