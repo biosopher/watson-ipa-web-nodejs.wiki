@@ -13,7 +13,7 @@ If the upload is successful, you will get a response which looks like the follow
 ```
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
 ```
-##### NOTE: View Dialog Files on Your Dialog Service
+_**Note:** View Dialog Files on Your Dialog Service_
 To view all the dialog files uploaded to your service, use this command:
 ```
 curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
@@ -22,12 +22,12 @@ The response with available dialogs looks like the following:
 ```
 {"dialogs":[{"name":"ipa_demo", "dialog_id":"3d19efa8-4ba6-4ab4-a9a7-9e531c283935"}]}
 ```
-##### NOTE: How to Delete Dialog Files
+_**Note:** How to Delete Dialog Files_
 Use this command after replacing the `<dialog_id>`:
 ```
 curl -X DELETE https://gateway.watsonplatform.net/dialog/api/v1/dialogs/<dialog_id> -u "<username>:<password>"
 ```
-#### NOTE: How does IBM's Watson Dialog XML Work?
+#### How does IBM's Watson Dialog XML Work?
 I hope to come back and write a detailed explanation of the dialog.xml file.  To get started though, walk through  the [Watson Dialog tutorial](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/tutorial_advanced.shtml) and also review the [various XML elements in the dialog XML schema](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/layout_layout.shtml). 
 
 ### 2. And Now the Final Step
