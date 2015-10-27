@@ -78,6 +78,8 @@ Here are some other sample questions to classify:
 * Make a meeting with Sue
 * I want to meet at 5pm with John
 
+For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
+
 ### Update Project with the Classifer
 Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
 
@@ -85,8 +87,5 @@ Push the updated files to Bluemix.
 ```
 $ cf push
 ```
-
-For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
-
 ### Almost there!
 If you tried connect to the app now, you would get error as we still need to upload a Watson Dialog file to the Dialog service.  So let's [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
