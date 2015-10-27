@@ -51,6 +51,7 @@
 5. Point your browser to [http://localhost:3000](http://localhost:3000).
 
 **Invalid Credentials?**
+
 If you see this error, you likely did not enter your service credentials properly.
 
 ![](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/wiki/media/error-invalid_credentials.png)
