@@ -42,14 +42,6 @@ Once the classifier is trained, you will see something like this:
     "created" : "2015-05-28T18:08:57.393Z"
   } ]
 ```
-### Update Project with the Classifer
-Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
-
-Push the updated files to Bluemix.
-```
-$ cf push
-```
-
 ### Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
 
@@ -85,6 +77,14 @@ Here are some other sample questions to classify:
 * Arrange a meeting at 5p
 * Make a meeting with Sue
 * I want to meet at 5pm with John
+
+### Update Project with the Classifer
+Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
+
+Push the updated files to Bluemix.
+```
+$ cf push
+```
 
 For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
 
