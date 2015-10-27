@@ -14,7 +14,7 @@ Could not find service ipa-dialog_service to bind to <application_name>
 ```
 
 ### View your app on bluemix
-Navigate to your app using http://<application_name>.mybluemix.net. Replace `<application_name>` with your app's name.
+Navigate to your app using `http://{application_name}.mybluemix.net`. Replace `{application_name}` with your app's name.
 
 **Invalid Credentials?**
 If you see this error, you likely did not enter your service credentials properly.
