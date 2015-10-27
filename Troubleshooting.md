@@ -1,4 +1,3 @@
-### Troubleshooting
 * The main source of troubleshooting and recovery information is the Bluemix log. To view the log, run the following command:
 ```
 $ cf logs <application-name> --recent
