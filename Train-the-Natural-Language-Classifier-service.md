@@ -5,7 +5,7 @@ To get the app to classify the user's text input, we first need to train an NLC 
 2. Obtain your NLC service credentials by [displaying service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
 3. Replace `<username>` and `<password>` with the service credentials you from the previous section when you created your NLC service instance.
 ```
-$ curl -i -u "<username>":"<password>" \
+$ curl -i -u "<username>:<password>" \
 -F training_data=@nlc/ipa-web-nlc_training.csv \
 -F training_metadata="{\"language\":\"en\",\"name\":\"IPAClassifier\"}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers"
@@ -28,7 +28,7 @@ Training begins immediately but must finish before you can query the classifier.
 
 Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>` with your information:
 ```
-$ curl -i -u "<username>":"<password>" \
+$ curl -i -u "<username>:<password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>"
 ```
 Once the classifier is trained, you will see something like this:
@@ -48,7 +48,7 @@ Now that the classifier is trained, you can query it.
 
 Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `{username}`, `{password}`, and `{classifier_id}` with your information: 
 ```
-$ curl -G -u "{username}":"{password}" \
+$ curl -G -u "{username}:{password}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}/classify" \
 --data-urlencode "text=Please schedule a meeting with Sue at 5pm tomorrow"
 ```
