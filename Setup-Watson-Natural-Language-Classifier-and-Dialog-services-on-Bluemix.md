@@ -3,7 +3,7 @@
 
 2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli) if you haven't already.
 
-3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `{application_name}` to something unique. The name you use determines the URL of your application. For example, `{application_name}.mybluemix.net`.
+3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application_name>` to something unique. The name you use determines the URL of your application. For example, `<application_name>.mybluemix.net`.
 ```
 declared-services:
   ipa-dialog_service:
@@ -16,7 +16,7 @@ applications:
 - services:
   - ipa-natural_language_classifier_service
   - ipa-dialog_service
-  name: {application_name}
+  name: <application_name>
   command: node app.js
   path: .
   memory: 128M
@@ -40,8 +40,8 @@ $ cf create-service dialog standard ipa-dialog_service
 ### Application Push Errors
 If you didn't create your services properly, then you'll see an error like this error
 ```
-Could not find service ipa-natural_language_classifier_service to bind to {application_name}
+Could not find service ipa-natural_language_classifier_service to bind to <application_name>
 ```
 ```
-Could not find service ipa-dialog_service to bind to {application_name}
+Could not find service ipa-dialog_service to bind to <application_name>
 ```
