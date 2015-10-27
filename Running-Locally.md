@@ -34,6 +34,7 @@
   iv. In the app.js file paste the "Classifier ID". Save the app.js file.
   
 5. Install all packages required by Node.JS
+
   i. Change to the new directory that contains the project.
   ii. Run the following command:node
   ```
