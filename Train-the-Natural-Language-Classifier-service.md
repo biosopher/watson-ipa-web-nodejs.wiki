@@ -1,9 +1,9 @@
 ###How to Train the Natural Language Classifier service
-To get the app to classify the user's text input, we first need to train an NLC classifier. Issue the following cURL command to call the POST /classifiers/ method, which uploads the training data and creates the classifier:
+To get the app to classify the user's text input, we first need to train an NLC classifier. We'll do this using [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) which contains the user text examples mapped to predefined classes.
 
-1. Obtain your NLC service credentials by [displaying service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
-2. Replace `{username}` and `{password}` with the service credentials you from the previous section when you created your NLC service instance.
-3. Replace `{path_to_project}` with the path to [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) located in [{project root}/nlc](https://github.com/biosopher/watson-ipa-web-nodejs/tree/master/nlc).
+1. `cd` to the root directory of your project where we'll issue the following cURL command to call the POST /classifiers/ method which uploads the training data and creates the classifier.
+2. Obtain your NLC service credentials by [displaying service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
+3. Replace `{username}` and `{password}` with the service credentials you from the previous section when you created your NLC service instance.
 ```
 $ curl -i -u "{username}":"{password}" \
 -F training_data=@{path_to_project}/nlc/ipa-web-nlc_training.csv \
@@ -23,10 +23,8 @@ The response includes a new classifier ID and status. For example:
 "status_description": "The classifier instance is in its training phase, not yet ready to accept classify requests"
 }
 ```
-
-Training begins immediately and must finish before you can query the classifier. 
-
-Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
+### Wait for Training to Complete
+Training begins immediately but must finish before you can query the classifier. Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
 
 Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `{username}`, `{password}`, and `{classifier_id}' with your information:
 ```
