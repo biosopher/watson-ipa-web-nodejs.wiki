@@ -21,22 +21,21 @@ applications:
   path: .
   memory: 128M
 ```
-4. Connect to Bluemix with the command line tool.  
+### Create the Services on Bluemix
+Connect to Bluemix with the command line tool.  
 ```
 $ cf api https://api.ng.bluemix.net
 $ cf login -u <your user ID>
 ```
-
-### Create the Services on Bluemix
-1. Create the Natural Language Classifier service
+Create the Natural Language Classifier service
 ```
 $ cf create-service natural_language_classifier standard ipa-nlc_service
 ```
-2. Create the Dialog service
+Create the Dialog service
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-### Link Services to Your App
+### Bind Services to Your App
 Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
 ```
 cf push
