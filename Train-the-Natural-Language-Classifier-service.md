@@ -28,19 +28,20 @@ Training begins immediately but must finish before you can query the classifier.
 
 Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>` with your information:
 ```
-$ curl -u "<username>":"<password>" \
+$ curl -i -u "<username>":"<password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>"
 ```
 Once the classifier is trained, you will see something like this:
 ```
 {
-  "classifiers" : [ {
-    "classifier_id" : "10D41B-nlc-1",
-    "url" : "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/10D41B-nlc-1",
-    "name" : "IPAClassifier",
-    "language" : "en",
-    "created" : "2015-05-28T18:08:57.393Z"
-  } ]
+  "classifier_id" : "98A37Cx3-nlc-195",
+  "name" : "IPAClassifier",
+  "language" : "en",
+  "created" : "2015-10-27T17:50:04.122Z",
+  "url" : "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/98A37Cx3-nlc-195",
+  "status" : "Available",
+  "status_description" : "The classifier instance is now available and is ready to take classifier requests."
+}
 ```
 ### Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
