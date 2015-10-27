@@ -36,8 +36,8 @@ $ cf create-service natural_language_classifier standard ipa-natural_language_cl
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-### Push to Bluemix
-Run the following command to push the application:
+### Link Services to Your App
+Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
 ```
 cf push
 ```
