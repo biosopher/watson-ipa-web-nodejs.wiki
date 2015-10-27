@@ -10,9 +10,9 @@ The output will look similar to this:
   "dialog": [
    {
     "credentials": {
-     **"password": "HGHglThMFjUH",**
+     "password": "HGHglThMFjUH",
      "url": "https://gateway.watsonplatform.net/dialog/api",
-     **"username": "eb78e217-69c2-461c-b722-fae7f65efb04"**
+     "username": "eb78e217-69c2-461c-b722-fae7f65efb04"
     },
     "label": "dialog",
     "name": "ipa-dialog_service",
@@ -27,9 +27,9 @@ The output will look similar to this:
   "natural_language_classifier": [
    {
     "credentials": {
-     **"password": "cAUVlR5e2O3J",**
+     "password": "cAUVlR5e2O3J",
      "url": "https://gateway.watsonplatform.net/natural-language-classifier/api",
-     **"username": "0e7bc536-f63c-4174-b44d-27a5dbb28d20"**
+     "username": "0e7bc536-f63c-4174-b44d-27a5dbb28d20"
     },
     "label": "natural_language_classifier",
     "name": "ipa-nlc_service",
