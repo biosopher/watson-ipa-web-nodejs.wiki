@@ -9,12 +9,12 @@ declared-services:
   ipa-dialog_service:
     label: dialog
     plan: standard
-  ipa-natural_language_classifier_service:
+  ipa-nlc_service:
     label: natural_language_classifier
     plan: standard
 applications:
 - services:
-  - ipa-natural_language_classifier_service
+  - ipa-nlc_service
   - ipa-dialog_service
   name: <application_name>
   command: node app.js
@@ -30,7 +30,7 @@ $ cf login -u <your user ID>
 ### Create the Services on Bluemix
 1. Create the Natural Language Classifier service
 ```
-$ cf create-service natural_language_classifier standard ipa-natural_language_classifier_service
+$ cf create-service natural_language_classifier standard ipa-nlc_service
 ```
 2. Create the Dialog service
 ```
@@ -44,7 +44,7 @@ cf push
 **Get an Error?**
 If you didn't create your NLC service properly, you'll see this.
 ```
-Could not find service ipa-natural_language_classifier_service to bind to <application_name>
+Could not find service ipa-nlc_service to bind to <application_name>
 ```
 Or if you didn't create your Dialog service properly, you'll get this.
 ```
