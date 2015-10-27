@@ -44,9 +44,9 @@
   $ npm install
   ```
 4. Run the following command to start the application:
-```
-node app.js
-```
+  ```
+  node app.js
+  ```
 5. Point your browser to [http://localhost:3000](http://localhost:3000).
 
 **Invalid Credentials?**
