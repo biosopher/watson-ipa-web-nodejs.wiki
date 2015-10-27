@@ -3,10 +3,10 @@ To get the app to classify the user's text input, we first need to train an NLC 
 
 1. `cd` to the root directory of your project where we'll issue the following cURL command to call the POST /classifiers/ method which uploads the training data and creates the classifier.
 2. Obtain your NLC service credentials by [displaying service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
-3. Replace `{username}` and `{password}` with the service credentials you from the previous section when you created your NLC service instance.
+3. Replace `<username>` and `<password>` with the service credentials you from the previous section when you created your NLC service instance.
 ```
-$ curl -i -u "{username}":"{password}" \
--F training_data=@{path_to_project}/nlc/ipa-web-nlc_training.csv \
+$ curl -i -u "<username>":"<password>" \
+-F training_data=@nlc/ipa-web-nlc_training.csv \
 -F training_metadata="{\"language\":\"en\",\"name\":\"IPAClassifier\"}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers"
 ```
@@ -26,10 +26,10 @@ The response includes a new classifier ID and status. For example:
 ### Wait for Training to Complete
 Training begins immediately but must finish before you can query the classifier. Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
 
-Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `{username}`, `{password}`, and `{classifier_id}' with your information:
+Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>' with your information:
 ```
-$ curl -u "{username}":"{password}" \
-"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}"
+$ curl -u "<username>":"<password>" \
+"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>"
 ```
 
 ### Update Project with the Classifer
