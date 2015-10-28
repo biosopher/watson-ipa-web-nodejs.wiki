@@ -106,4 +106,4 @@ Push the updated files to Bluemix.
 $ cf push
 ```
 ###5. Almost there!
-If you tried connect to the app now, you would get error as we still need to upload a Watson Dialog file to the Dialog service.  So let's [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
+If you tried connecting to the app now, you'd get error as we still need to upload a Watson Dialog file to the Dialog service.  So let's [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
