@@ -3,7 +3,7 @@ To get the app to classify the user's text input, we first need to train an NLC 
 
 a) `cd` to the root directory of your project where we'll issue the following cURL command to call the POST /classifiers/ method which uploads the training data and creates the classifier.
 
-b) Obtain your NLC service credentials by [displaying service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
+b) Obtain your NLC service credentials by following these [steps to display Bluemix service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
 
 c) Replace `<username>` and `<password>` with the service credentials you from the previous section when you created your NLC service instance.
 ```
