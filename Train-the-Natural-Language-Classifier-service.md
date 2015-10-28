@@ -11,13 +11,13 @@ c) Replace `<username>` and `<password>` with the service credentials you from t
 ```
 $ curl -i -u "<username>:<password>" \
 -F training_data=@nlc/ipa-web-nlc_training.csv \
--F training_metadata="{\"language\":\"en\",\"name\":\"ipa_demo\"}" \
+-F training_metadata="{\"language\":\"en\",\"name\":\"demo_ipa\"}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers"
 ```
 The response includes a new classifier ID and status. For example:
 ```
 {
-"name": "ipa_demo",
+"name": "demo_ipa",
 "language": "en",
 "status": "Training",
 "url": "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/10D41B-nlc-1",
@@ -38,7 +38,7 @@ Once the classifier is trained, you will see something like this:
 ```
 {
   "classifier_id" : "98A37Cx3-nlc-195",
-  "name" : "ipa_demo",
+  "name" : "demo_ipa",
   "language" : "en",
   "created" : "2015-10-27T17:50:04.122Z",
   "url" : "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/98A37Cx3-nlc-195",
