@@ -1,6 +1,7 @@
-### Get Access Credentials for Your Dialog Service
+#### 1. Get Access Credentials for Your Dialog Service
+Obtain your NLC service credentials by following these [steps to display Bluemix service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
 
-#### 1. Upload the Watson Dialog File
+#### 2. Upload the Watson Dialog File
 Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialogs/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialogs/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
 ```
 curl -X POST -F "file=@dialogs/ipa-v1.xml" -F "name=demo_ipa" https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
@@ -32,5 +33,5 @@ Explore [the Dialog Services's REST APIs](https://www.ibm.com/smarterplanet/us/e
 #### How does IBM's Watson Dialog XML Work?
 I hope to come back and write a detailed explanation of the dialog.xml file.  To get started though, walk through  the [Watson Dialog tutorial](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/tutorial_advanced.shtml) and also review the [various XML elements in the dialog XML schema](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/layout_layout.shtml). 
 
-### 2. And Now the Final Step
+### 3. And Now the Final Step
 We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix) one last time.
