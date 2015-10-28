@@ -81,6 +81,16 @@ Here are some other sample questions to classify:
 
 For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
 
+** Viewing All Classifiers **
+Run this command to view all classifiers. Replacing `<username>` and `<password>` with your own. 
+```
+curl -X GET https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers -u "<username>:<password>"
+```
+** Deleting a Classifier **
+To delete a classifier, run this command after replacing `<classifier_id>` for the appropriate classifier along replacing these `<username>` and `<password>` with your. 
+```
+curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id> -u "<username>:<password>"
+```
 ### Update Project with the Classifer
 Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
 
