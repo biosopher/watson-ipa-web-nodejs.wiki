@@ -93,9 +93,9 @@ To delete a classifier, run this command after replacing `<classifier_id>` for t
 ```
 curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id> -u "<username>:<password>"
 ```
-**Classifier REST APIs**
+**Explore the NLC's REST APIs**
 
-View the [additional REST APIs for the Natural Language Classifier](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/).  There are many more options to explore.
+Review [the Natural Language Classifier's REST APIs](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/apis#!/natural-language-classifier).  We also have a [Swagger version of the the NLC API](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/natural-language-classifier/api/v1/).  There are many more options to explore.
 
 ### Update Project with the Classifer
 Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
