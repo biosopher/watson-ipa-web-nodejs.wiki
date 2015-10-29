@@ -1,9 +1,9 @@
-### Setup Bluemix and Cloud Foundry
-1. You need a Bluemix account. If you don't have one, [sign up](https://apps.admin.ibmcloud.com/manage/trial/bluemix.html).
+#### 1. Setup Bluemix and Cloud Foundry
+A) You need a Bluemix account. If you don't have one, [sign up](https://apps.admin.ibmcloud.com/manage/trial/bluemix.html).
 
-2. Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli#getting-started) if you haven't already.
+B) Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli#getting-started) if you haven't already.
 
-3. Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application_name>` to something unique. The name you use determines the URL of your application. For example, `<application_name>.mybluemix.net`.
+C) Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application_name>` to something unique. The name you use determines the URL of your application. For example, `<application_name>.mybluemix.net`.
 ```
 declared-services:
   ipa-dialog_service:
@@ -21,7 +21,7 @@ applications:
   path: .
   memory: 128M
 ```
-### Create the Services on Bluemix
+####2. Create the Services on Bluemix
 Connect to Bluemix with the command line tool.  
 ```
 $ cf api https://api.ng.bluemix.net
@@ -35,7 +35,7 @@ Create the Dialog service
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-### Bind Services to Your App
+####3. Bind Services to Your App
 Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
 ```
 cf push
@@ -49,5 +49,23 @@ Or if you didn't create your Dialog service properly, you'll get this.
 ```
 Could not find service ipa-dialog_service to bind to <application_name>
 ```
-### Not there yet...!
+####4. Update App.js with Credentials for Services
+A) First you'll need to [follow these instructions to obtain your service credentials](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line).
+
+B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  Replace `<username>` and `<password>` for **BOTH SERVICES** with appropriate username and password from each service that you obtained in the prior step.
+```
+var dialogCredentials =  extend({
+    url: "https://gateway.watsonplatform.net/dialog/api",
+    username: "<username>",
+    password: "<password>"
+}, bluemix.getServiceCreds('dialog')); // VCAP_SERVICES
+
+// if bluemix credentials exists, then override local
+var nlcCredentials =  extend({
+    "url": "https://gateway.watsonplatform.net/natural-language-classifier/api",
+    username: "<username>",
+    password: "<password>"
+}, bluemix.getServiceCreds('nlc')); // VCAP_SERVICES
+```
+####5. Not there yet...!
 If you tried connect to the app now, you would get error as we still need to configure our services.  So first let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
