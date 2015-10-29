@@ -25,7 +25,16 @@ applications:
 Connect to Bluemix with the command line tool.  
 ```
 $ cf api https://api.ng.bluemix.net
-$ cf login -u <your user ID>
+Setting api endpoint to https://api.ng.bluemix.net...
+
+$ cf login
+OK
+
+Email> [my-email]
+Password> [my-password]
+
+Authenticating...
+OK
 ```
 Create the Natural Language Classifier service
 ```
