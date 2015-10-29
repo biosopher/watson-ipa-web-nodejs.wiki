@@ -4,9 +4,9 @@ Obtain your NLC service credentials by following these [steps to display Bluemix
 #### 2. Upload the Watson Dialog File
 ![](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/wiki/media/configure_dialog.png)
 
-Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml). Use the following command to upload this file to Bluemix. 
+Next, We push our dialog file to the Dialog service bound to the app. The dialog file for this application is packaged with the project at [/dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml). Use the following command to upload this file to Bluemix. **Replace `<unique_dialog_name>` with the globally unique dialog name that you entered into [public/js/index.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/public/js/index.js).
 ```
-curl -X POST -F "file=@dialog/ipa-v1.xml" -F "name=demo_ipa" https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
+curl -X POST -F "file=@dialog/ipa-v1.xml" -F "name=<unique_dialog_name>" https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
 ```
 Adjust the path to your dialog file as necessary.  Replace `<username>` and `<password>` with the `username` and `password` credentials for the Dialog service from the prior step..
 
@@ -22,7 +22,7 @@ curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<userna
 ```
 The response with available dialogs looks like the following:
 ```
-{"dialogs":[{"name":"ipa_demo", "dialog_id":"3d19efa8-4ba6-4ab4-a9a7-9e531c283935"}]}
+{"dialogs":[{"name":"<unique_dialog_name>", "dialog_id":"3d19efa8-4ba6-4ab4-a9a7-9e531c283935"}]}
 ```
 **Delete Dialog files using this command (after replacing the `<dialog_id>`):**
 ```
