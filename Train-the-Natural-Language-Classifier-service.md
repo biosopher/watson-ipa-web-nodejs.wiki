@@ -100,12 +100,5 @@ curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/ap
 
 Review [the Natural Language Classifier's REST APIs](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/natural-language-classifier/api/v1/).  We also have a [Swagger version of the the NLC API](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/apis#!/natural-language-classifier).  There are many more options to explore.
 
-####4. Update Project with the Classifer
-Update the [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js) file with the classifier id in the response from the API when you create the classifier. 
-
-Push the updated files to Bluemix.
-```
-$ cf push
-```
-###5. Almost there!
+###4. Almost there!
 If you tried connecting to the app now, you'd get error as we still need to upload a Watson Dialog file to the Dialog service.  So let's [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
