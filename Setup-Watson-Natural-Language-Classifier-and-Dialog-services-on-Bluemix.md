@@ -52,7 +52,7 @@ Could not find service ipa-dialog_service to bind to <application_name>
 ####4. Update App.js with Credentials for Services
 A) First you'll need to [follow these instructions to obtain your service credentials](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line).
 
-B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  Replace `<username>` and `<password>` for **BOTH SERVICES** with appropriate username and password from each service that you obtained in the prior step.
+B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
 ```
 var dialogCredentials =  extend({
     url: "https://gateway.watsonplatform.net/dialog/api",
