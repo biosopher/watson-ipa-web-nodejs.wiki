@@ -1,7 +1,7 @@
 #### 1. Setup Bluemix and Cloud Foundry
 A) You need a Bluemix account. If you don't have one, [sign up](https://apps.admin.ibmcloud.com/manage/trial/bluemix.html).
 
-B) Download and install the [Cloud-foundry CLI tool](https://github.com/cloudfoundry/cli#getting-started) if you haven't already.
+B) Bluemix use Cloud Foundry's command line tools to interact with your services from the command line.  If you haven't already installed these tools, then go to the [Cloud-foundry CLI tool page](https://github.com/cloudfoundry/cli#getting-started), scroll down to the installer section, and select the .pkg or .tgz approach.
 
 C) Edit the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml) file and change `<application_name>` to something unique. The name you use determines the URL of your application. For example, `<application_name>.mybluemix.net`.
 ```
