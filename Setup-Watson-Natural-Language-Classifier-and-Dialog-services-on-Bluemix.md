@@ -21,7 +21,12 @@ applications:
   path: .
   memory: 128M
 ```
-####2. Create the Services on Bluemix
+####2. Name Your Dialog
+Dialog names must be globally unique.  So think of a clever dialog name and replace the `<unique_dialog_name>` in [public/js/index.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/public/js/index.js).
+```
+
+```
+####3. Create the Services on Bluemix
 Connect to Bluemix with the command line tool.  
 ```
 $ cf api https://api.ng.bluemix.net
@@ -44,7 +49,7 @@ Create the Dialog service
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-####3. Bind Services to Your App
+####4. Bind Services to Your App
 Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
 ```
 cf push
@@ -58,7 +63,7 @@ Or if you didn't create your Dialog service properly, you'll get this.
 ```
 Could not find service ipa-dialog_service to bind to <application_name>
 ```
-####4. Update App.js with Credentials for Services
+####5. Update App.js with Credentials for Services
 A) First you'll need to [follow these instructions to obtain your service credentials](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line).
 
 B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
@@ -76,5 +81,5 @@ var nlcCredentials =  extend({
     password: "<password>"
 }, bluemix.getServiceCreds('nlc')); // VCAP_SERVICES
 ```
-####5. Not there yet...!
+####6. Not there yet...!
 If you tried connect to the app now, you would get error as we still need to configure our services.  So first let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
