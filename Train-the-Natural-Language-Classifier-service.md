@@ -1,6 +1,6 @@
 ####1. Train Your Natural Language Classifier service
 
-![](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/wiki/media/train_classifier.png)
+![](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/wiki/media/nlc_flow.png)
 
 To get the app to classify the user's text input, we first need to train an NLC classifier. We'll do this using [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) which contains the user text examples mapped to predefined classes.
 
