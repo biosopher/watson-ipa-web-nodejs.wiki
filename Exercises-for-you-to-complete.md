@@ -1,13 +1,13 @@
 Here are recommended improvements that you can make to the IPA demo in order to better understand how the Watson NLC and Dialog services work.
 
-#### 1. Add Support for Inviting More Than One Person
+##### 1. Add Support for Inviting More Than One Person
 At present, you can only send emails, SMS, and meeting invites to a single person.  As a start, search [dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml) for `var_invite_attendee1`.  Determine how that variable is set and then add support for additional attendee variables.
 
 A) Update the Watson Dialog XML [dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml) to support inviting multiple contact.
 
 B) Delete the old dialog file from the Dialog service and upload your updated Dialog XML [dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml).
 
-#### 2. Add Support for Map Directions
+##### 2. Add Support for Map Directions
 The challenge here is to detect a location entity.  This could be the name of a business (Peets Coffee), location in the user's phone books (Kelly's house), or an address (425 Market St, San Francisco).  
 
 - Navigate to *
@@ -20,7 +20,7 @@ B) Delete the old classifier and create a new NLC classifier using your udpated 
 
 C) Decide whether you need to use Dialog or not. If so delete the old dialog file and update the Watson Dialog XML [dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml) to support map directions.
 
-#### 3. Add Support for Location Recommendations
+##### 3. Add Support for Location Recommendations
 The challenge here is to detect a location entity.  This could be the name of a business (Peets Coffee), location in the user's phone books (Kelly's house), or an address (425 Market St, San Francisco).  
 
 - Where's the nearest *
