@@ -1,4 +1,4 @@
-Here are recommended additions that you should make to the IPA demo in order to learn more about how the Watson NLC and Dialog services work.
+Here are recommended improvements that you can make to the IPA demo in order to better understand how the Watson NLC and Dialog services work.
 
 #### 1. Add Support for Inviting More Than One Person
 At present, you can only send emails, SMS, and meeting invites to a single person.  As a start, search [dialog/ipa-v1.xml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/dialog/ipa-v1.xml) for `var_invite_attendee1`.  Determine how that variable is set and then add support for additional attendee variables.
