@@ -1,7 +1,7 @@
 ### Displaying Service Access Credentials via the Command Line
 The following command will display access credentials for you services.  Replace `<application_name>` with your application's name.
 ```
-cf env <application_name>
+$ cf env <application_name>
 ```
 The output will look similar to this:
 ```
