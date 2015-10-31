@@ -52,7 +52,7 @@ $ cf create-service dialog standard ipa-dialog_service
 ####4. Bind Services to Your App
 Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
 ```
-cf push
+$ cf push
 ```
 **Get an Error?**
 If you didn't create your NLC service properly, you'll see this.
