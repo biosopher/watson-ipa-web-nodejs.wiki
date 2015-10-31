@@ -50,10 +50,10 @@ Once the classifier is trained, you will see something like this:
 ####3. Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
 
-Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `{username}`, `{password}`, and `{classifier_id}` with your information: 
+Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `<username>`, `<password>`, and `<classifier_id>` with your information: 
 ```
-$ curl -G -u "{username}:{password}" \
-"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/{classifier_id}/classify" \
+$ curl -G -u "<username>:<password>" \
+"https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>/classify" \
 --data-urlencode "text=Please schedule a meeting with Sue at 5pm tomorrow"
 ```
 The API returns a response that includes the name of class for which the classifier has the highest confidence. Other class-confidence pairs are listed in descending order of confidence:
