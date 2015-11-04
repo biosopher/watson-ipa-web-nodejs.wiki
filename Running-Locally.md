@@ -46,6 +46,7 @@ var nlcCredentials =  extend({
     password: "<password>"
 }, bluemix.getServiceCreds('nlc')); // VCAP_SERVICES
 ```  
+
 3. Download and install Node.js and npm.
 
 4. Install all packages required by Node.JS
