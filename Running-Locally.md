@@ -31,11 +31,25 @@
   ```
   ii. Copy `username`, `password`, and `url` from the credentials.
 
-  iii. Open the app.js file and paste the username, password, and url credentials for the service.
+3. Update App.js with Credentials for Services
+A) First you'll need to [follow these instructions to obtain your service credentials](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line).
 
-  iv. In the app.js file paste the "Classifier ID". Save the app.js file.
-  
-3. Install all packages required by Node.JS
+B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
+```
+var dialogCredentials =  extend({
+    url: "https://gateway.watsonplatform.net/dialog/api",
+    username: "<username>",
+    password: "<password>"
+}, bluemix.getServiceCreds('dialog')); // VCAP_SERVICES
+
+// if bluemix credentials exists, then override local
+var nlcCredentials =  extend({
+    "url": "https://gateway.watsonplatform.net/natural-language-classifier/api",
+    username: "<username>",
+    password: "<password>"
+}, bluemix.getServiceCreds('nlc')); // VCAP_SERVICES
+```  
+4. Install all packages required by Node.JS
 
   i. Change to the new directory that contains the project.
   
