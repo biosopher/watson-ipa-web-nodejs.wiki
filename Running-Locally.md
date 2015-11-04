@@ -29,7 +29,9 @@
   ```
   ii. Copy `username`, `password`, and `url` from the credentials.
 
-2. Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
+2. Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  
+The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
+
 ```
 var dialogCredentials =  extend({
     url: "https://gateway.watsonplatform.net/dialog/api",
