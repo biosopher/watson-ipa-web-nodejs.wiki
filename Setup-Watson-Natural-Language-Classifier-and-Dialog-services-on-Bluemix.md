@@ -72,23 +72,5 @@ Or if you didn't create your Dialog service properly, you'll get this.
 ```
 Could not find service ipa-dialog_service to bind to <application_name>
 ```
-####5. Update App.js with Credentials for Services
-A) First you'll need to [follow these instructions to obtain your service credentials](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line).
-
-B) Enter these credentials into [app.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/app.js).  The section below shows where you need to do this.  Replace `<username>` and `<password>` for **both NLC & Dialog services** with appropriate username and password from each service that you obtained in the prior step.
-```
-var dialogCredentials =  extend({
-    url: "https://gateway.watsonplatform.net/dialog/api",
-    username: "<username>",
-    password: "<password>"
-}, bluemix.getServiceCreds('dialog')); // VCAP_SERVICES
-
-// if bluemix credentials exists, then override local
-var nlcCredentials =  extend({
-    "url": "https://gateway.watsonplatform.net/natural-language-classifier/api",
-    username: "<username>",
-    password: "<password>"
-}, bluemix.getServiceCreds('nlc')); // VCAP_SERVICES
-```
-####6. Not there yet...!
+####5. Not there yet...!
 If you tried connect to the app now, you would get error as we still need to configure our services.  So first let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
