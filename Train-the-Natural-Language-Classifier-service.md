@@ -30,9 +30,9 @@ The response includes a new classifier ID and status. For example:
 ####2. Wait for Training to Complete
 Training begins immediately but must finish before you can query the classifier. Check the training status periodically until you see a status of `Available`. With this sample data, training takes about 6 minutes:
 
-Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<username>`, `<password>`, and `<classifier_id>` with your information:
+Issue a `GET /classifiers/{classifier_id}` call to retrieve the status of the classifier. In the following example, replace `<nlc_service_username>`, `<nlc_service_password>`, and `<classifier_id>` with your information:
 ```
-$ curl -i -u "<username>:<password>" \
+$ curl -i -u "<nlc_service_username>:<nlc_service_password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>"
 ```
 Once the classifier is trained, you will see something like this:
@@ -50,9 +50,9 @@ Once the classifier is trained, you will see something like this:
 ####3. Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
 
-Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `<username>`, `<password>`, and `<classifier_id>` with your information: 
+Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `<nlc_service_username>`, `<nlc_service_password>`, and `<classifier_id>` with your information: 
 ```
-$ curl -G -u "<username>:<password>" \
+$ curl -G -u "<nlc_service_username>:<nlc_service_password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>/classify" \
 --data-urlencode "text=Please schedule a meeting with Sue at 5pm tomorrow"
 ```
@@ -93,9 +93,9 @@ curl -X GET https://gateway.watsonplatform.net/natural-language-classifier/api/v
 ```
 **Deleting a Classifier**
 
-To delete a classifier, run this command after replacing `<classifier_id>` for the appropriate classifier along replacing these `<username>` and `<password>` with your. 
+To delete a classifier, run this command after replacing `<classifier_id>` for the appropriate classifier along replacing these `<nlc_service_username>` and `<nlc_service_password>` with your. 
 ```
-curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id> -u "<username>:<password>"
+curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id> -u "<nlc_service_username>:<nlc_service_password>"
 ```
 #####Explore the NLC's REST APIs
 
