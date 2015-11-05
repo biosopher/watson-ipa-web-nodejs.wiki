@@ -8,9 +8,9 @@ a) `cd` to the root directory of your project where we'll issue the following cU
 
 b) Obtain your NLC service credentials by following these [steps to display Bluemix service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
 
-c) Replace `<username>` and `<password>` with the service credentials you from the previous section when you created your NLC service instance.
+c) Replace `<nlc_service_username>` and `<nlc_service_password>` with the NLC service credentials you from the previous section when you created your NLC service instance.
 ```
-$ curl -i -u "<username>:<password>" \
+$ curl -i -u "<nlc_service_username>:<nlc_service_password>" \
 -F training_data=@nlc/ipa-web-nlc_training.csv \
 -F training_metadata="{\"language\":\"en\",\"name\":\"demo_ipa\"}" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers"
