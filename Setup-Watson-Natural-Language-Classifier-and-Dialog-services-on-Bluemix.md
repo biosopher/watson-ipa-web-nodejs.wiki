@@ -24,7 +24,7 @@ applications:
   memory: 128M
 ```
 ####2. Name Your Dialog
-Dialog names must be globally unique.  So think of a clever dialog name and replace the `<unique_dialog_name>` in [public/js/index.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/public/js/index.js).
+Dialog names must be globally unique.  So think of a clever dialog name and replace the `<unique_dialog_name>` in [public/javascript/ipaRemote.js](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/public/javascript/ipaRemote.js).
 ```
 var IPA_DIALOG_NAME = "<unique_dialog_name>";
 ```
