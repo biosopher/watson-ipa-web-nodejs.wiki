@@ -17,7 +17,7 @@ If the upload is successful, you will get a response which looks like the follow
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
 ```
 #### 3. And Now the Final Step
-We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix) one last time.
+We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix).
 
 
 ####********** Additional Information **********
