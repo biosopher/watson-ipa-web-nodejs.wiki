@@ -58,5 +58,5 @@ Create the Dialog service
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-####4. Next We Train the NLC
+####4. Next up? Training the Natural Language Classifier
 Our NLC service is running so let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
