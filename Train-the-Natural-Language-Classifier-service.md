@@ -88,7 +88,10 @@ Here are some other sample questions to classify:
 Your NLC service is now ready to accept user input.  So we're over 1/2 way completed.  We just need to [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML) so we can have an interactive conversation with the user.
 
 
-####******* Additional Information ********
+***
+**ADDITIONAL INFORMATION**
+***
+
 For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
 
 **Viewing All Classifiers**
