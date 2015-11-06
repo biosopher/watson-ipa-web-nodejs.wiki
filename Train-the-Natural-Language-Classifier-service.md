@@ -2,13 +2,14 @@
 
 ![](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/wiki/media/nlc_flow.png)
 
-To get the app to classify the user's text input, we first need to train an NLC classifier. We'll do this using [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) which contains the user text examples mapped to predefined classes.
+To classify a user's text input, we need to train an NLC classifier. We do this using [ipa-web-nlc_training.csv](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/nlc/ipa-web-nlc_training.csv) which contains the user text examples mapped to predefined classes. In this step then, We'll issue the following cURL command to call the POST /classifiers/ method to upload the training data and create the classifier.
 
-a) `cd` to the root directory of your project where we'll issue the following cURL command to call the POST /classifiers/ method which uploads the training data and creates the classifier.
+a) `cd` to the root directory of your project.
 
-b) Obtain your NLC service credentials by following these [steps to display Bluemix service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool.
+b) Obtain your NLC service credentials by following these [steps to display Bluemix service credentials from the command line](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Obtaining-Service-Credentials-from-the-Command-Line) or by going through the Bluemix admin tool (if you already know how to do that).
 
-c) Replace `<nlc_service_username>` and `<nlc_service_password>` with the NLC service credentials you from the previous section when you created your NLC service instance.
+c) Replace `<nlc_service_username>` and `<nlc_service_password>` with the NLC service credentials from the previous step.
+
 ```
 $ curl -i -u "<nlc_service_username>:<nlc_service_password>" \
 -F training_data=@nlc/ipa-web-nlc_training.csv \
@@ -83,6 +84,10 @@ Here are some other sample questions to classify:
 * Make a meeting with Sue
 * I want to meet at 5pm with John
 
+###4. Next Up: Configuring the Dialog Service
+So proceed to [setp the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
+
+####******* Additional Information ********
 For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
 
 **Viewing All Classifiers**
@@ -100,6 +105,3 @@ curl -X DELETE https://gateway.watsonplatform.net/natural-language-classifier/ap
 #####Explore the NLC's REST APIs
 
 Review [the Natural Language Classifier's REST APIs](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/natural-language-classifier/api/v1/).  We also have a [Swagger version of the the NLC API](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/apis#!/natural-language-classifier).  There are many more options to explore.
-
-###4. Almost there!
-If you tried connecting to the app now, you'd get error as we still need to upload a Watson Dialog file to the Dialog service.  So let's [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
