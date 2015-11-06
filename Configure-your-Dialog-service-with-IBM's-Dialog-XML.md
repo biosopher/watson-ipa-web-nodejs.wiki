@@ -16,6 +16,12 @@ If the upload is successful, you will get a response which looks like the follow
 ```
 {"dialog_id": "4ff28b26-63ef-492f-902d-86a467f50040"}
 ```
+#### 3. And Now the Final Step
+We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix) one last time.
+
+
+####********** Additional Information **********
+
 **View all Dialog files uploaded to your service using this command:**
 ```
 curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
@@ -34,6 +40,3 @@ Explore [the Dialog Services's REST APIs](https://www.ibm.com/smarterplanet/us/e
 
 #### How does IBM's Watson Dialog XML Work?
 I hope to come back and write a detailed explanation of the dialog.xml file.  To get started though, walk through  the [Watson Dialog tutorial](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/tutorial_advanced.shtml) and also review the [various XML elements in the dialog XML schema](https://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/dialog/layout_layout.shtml). 
-
-### 3. And Now the Final Step
-We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix) one last time.
