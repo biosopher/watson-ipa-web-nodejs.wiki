@@ -20,8 +20,9 @@ If the upload is successful, you will get a response which looks like the follow
 We're ready to [push the app to Bluemix](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Push-App-to-Bluemix).
 
 
-####********** Additional Information **********
-
+***
+**ADDITIONAL INFORMATION**
+***
 **View all Dialog files uploaded to your service using this command:**
 ```
 curl -X GET https://gateway.watsonplatform.net/dialog/api/v1/dialogs -u "<username>:<password>"
