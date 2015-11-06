@@ -85,7 +85,8 @@ Here are some other sample questions to classify:
 * I want to meet at 5pm with John
 
 ####4. Next Step? Configuring the Dialog Service!
-Your NLC service is now ready to accept user input.  Now we can proceed to [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML).
+Your NLC service is now ready to accept user input.  So we're over 1/2 way completed.  We just need to [setup the Watson Dialog service](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Configure-your-Dialog-service-with-IBM's-Dialog-XML) so we can have an interactive conversation with the user.
+
 
 ####******* Additional Information ********
 For information on training classifiers, see the [NLC training tutorial](http://www.ibm.com/smarterplanet/us/en/ibmwatson/developercloud/doc/nl-classifier/get_start.shtml).
