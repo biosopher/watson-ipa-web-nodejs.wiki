@@ -29,7 +29,7 @@ Dialog names must be globally unique.  So think of a clever dialog name and repl
 var IPA_DIALOG_NAME = "<unique_dialog_name>";
 ```
 ####3. Create the Services on Bluemix
-Connect to Bluemix with the command line tool.  
+Connect to Bluemix with the command line tool as shown below.  You'll be entering the text on lines beginning with the dollar sign ($).
 ```
 $ cf api https://api.ng.bluemix.net
 Setting api endpoint to https://api.ng.bluemix.net...
@@ -58,19 +58,5 @@ Create the Dialog service
 ```
 $ cf create-service dialog standard ipa-dialog_service
 ```
-####4. Bind Services to Your App
-Run the following command to push the application and automatically bind the services to it (based on the configuration in the [manifest.yml](https://github.com/biosopher/watson-ipa-web-nodejs/blob/master/manifest.yml).
-```
-$ cf push
-```
-**Get an Error?**
-If you didn't create your NLC service properly, you'll see this.
-```
-Could not find service ipa-nlc_service to bind to <application_name>
-```
-Or if you didn't create your Dialog service properly, you'll get this.
-```
-Could not find service ipa-dialog_service to bind to <application_name>
-```
-####5. Not there yet...!
-If you tried connect to the app now, you would get error as we still need to configure our services.  So first let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
+####4. Next We Train the NLC
+Our NLC service is running so let's [train a NLC classifier with our user intent classes](https://github.com/biosopher/watson-ipa-web-nodejs/wiki/Train-the-Natural-Language-Classifier-service).
