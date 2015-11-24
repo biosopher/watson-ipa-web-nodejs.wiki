@@ -51,7 +51,7 @@ Once the classifier is trained, you will see something like this:
 ####3. Testing Your Classifier from the Command Line
 Now that the classifier is trained, you can query it.
 
-Classify some weather-related questions to review how your newly trained classifier responds. Here is an example call. Replace `<nlc_service_username>`, `<nlc_service_password>`, and `<classifier_id>` with your information: 
+Classify some assistant-related questions to review how your newly trained classifier responds. Here is an example call. Replace `<nlc_service_username>`, `<nlc_service_password>`, and `<classifier_id>` with your information: 
 ```
 $ curl -G -u "<nlc_service_username>:<nlc_service_password>" \
 "https://gateway.watsonplatform.net/natural-language-classifier/api/v1/classifiers/<classifier_id>/classify" \
