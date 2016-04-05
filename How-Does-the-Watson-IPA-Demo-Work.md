@@ -14,14 +14,14 @@ The web page created by [index.jade](https://github.com/biosopher/watson-ipa-web
     4 initConversation() {Calls the Watson Dialog service to start a conversation)
 
 The web pages then waits for the user to press enter or click submit.
-`
-$('.input-btn').click(conductConversation);
-$userInput.keyup(function(event){
-    if(event.keyCode === 13) {
-        conductConversation();
-    }
-});
-`
+
+    $('.input-btn').click(conductConversation);
+    $userInput.keyup(function(event){
+        if(event.keyCode === 13) {
+            conductConversation();
+        }
+    });
+
 `conductConversation()` determines whether the intent received from the NLC is handled locally by the web page or is passed along to Watson Dialog.
 
     displayHumanChat(userIntentText);
